@@ -1,0 +1,47 @@
+{
+  "id": "sample-ee-importable",
+  "title": "전기기사 필기 — 핵심 공식 연습 덱",
+  "type": "summary",
+  "updatedAt": 1700000003000,
+  "items": [
+    {
+      "id": "sf-1",
+      "kind": "theory",
+      "title": "전기자기학: 쿨롱의 법칙 & 정전에너지",
+      "page": 1,
+      "prompt": "진공 중 정전력 {{F = Q₁Q₂ / 4πε₀r² [N]}} 이며, 유전체 단위 체적당 축적 에너지는 {{w = εE² / 2 [J/m³]}} 이다.",
+      "choices": [],
+      "answerNum": null,
+      "answerText": "",
+      "explanation": "w = (1/2)ED = (1/2)εE² = D²/(2ε)",
+      "notes": "",
+      "images": []
+    },
+    {
+      "id": "sf-2",
+      "kind": "theory",
+      "title": "전력공학: %임피던스 및 단락용량",
+      "page": 5,
+      "prompt": "퍼센트 리액턴스 {{%X = PX / 10V² [%]}} 이고, 단락용량은 {{Ps = (100 / %Z) × Pn [MVA]}} 이다.",
+      "choices": [],
+      "answerNum": null,
+      "answerText": "",
+      "explanation": "단위 주의: P는 [kVA], V는 선간전압 [kV]을 대입한다.",
+      "notes": "",
+      "images": []
+    },
+    {
+      "id": "sf-3",
+      "kind": "theory",
+      "title": "전기기기: 동기속도와 슬립",
+      "page": 73,
+      "prompt": "동기속도 {{Ns = 120f / p [rpm]}}, 유도전동기 회전속도 {{N = Ns(1 - s) [rpm]}} 이다.",
+      "choices": [],
+      "answerNum": null,
+      "answerText": "",
+      "explanation": "전동기 슬립 범위는 0 < s < 1 이다.",
+      "notes": "",
+      "images": []
+    }
+  ]
+}
